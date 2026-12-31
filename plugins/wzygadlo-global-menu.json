@@ -1,0 +1,14 @@
+{
+    "id": "globalMenu",
+    "name": "Global Menu",
+    "capabilities": ["daemon", "dankbar-widget", "ipc"],
+    "category": "utilities",
+    "repo": "https://github.com/wzygadlo/dms-global-menu",
+    "author": "wzygadlo",
+    "description": "Shows the focused application's menu bar in DankBar (dbusmenu and GTK menus over D-Bus)",
+    "dependencies": ["python3", "python3-gobject"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/wzygadlo/dms-global-menu/main/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}
